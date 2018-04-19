@@ -7,4 +7,5 @@
     aws autoscaling suspend-processes --auto-scaling-group-name stage111-NodeGroup-JCPVBF3MSPUV --scaling-processes AlarmNotification Launch
 
 **Resume Supsended-Process of ASG**
+
     aws autoscaling resume-processes --auto-scaling-group-name stage111-NodeGroup-JCPVBF3MSPUV --scaling-processes AlarmNotification Launch
