@@ -4,4 +4,4 @@
 
 **Add Suspneded-process in Auto Scaling Group**
 
-    autoscaling suspend-processes --auto-scaling-group-name stage111-NodeGroup-JCPVBF3MSPUV --scaling-processes AlarmNotification Launch
+    aws autoscaling suspend-processes --auto-scaling-group-name stage111-NodeGroup-JCPVBF3MSPUV --scaling-processes AlarmNotification Launch
