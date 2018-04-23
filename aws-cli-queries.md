@@ -11,4 +11,5 @@
     aws autoscaling resume-processes --auto-scaling-group-name stage111-NodeGroup-JCPVBF3MSPUV --scaling-processes AlarmNotification Launch
 
 **Find out an instance is part of which ELBs**
+
     aws elb describe-load-balancers | jq -r '.LoadBalancerDescriptions[] | select(.Instances[].InstanceId == "i-random") | .LoadBalancerName '
