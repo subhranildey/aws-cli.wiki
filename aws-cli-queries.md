@@ -15,4 +15,5 @@
     aws elb describe-load-balancers | jq -r '.LoadBalancerDescriptions[] | select(.Instances[].InstanceId == "i-random") | .LoadBalancerName '
 
 **Get id from name**
+
     aws ec2 describe-instances --filters 'Name=tag:Name,Values=use1x-mms-qa' --output text --query 'Reservations[*].Instances[*].InstanceId'
